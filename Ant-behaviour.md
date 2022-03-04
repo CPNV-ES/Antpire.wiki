@@ -1,3 +1,7 @@
+# Main Diagram
+
+You could download the diagram [here](https://github.com/CPNV-ES/Antpire/files/8183917/States.Logic.pdf) or see its [figma version](https://www.figma.com/file/K6gpyjxiMpMx3iDwwlNiLG/States-Logic?node-id=0%3A1).
+
 # Worker
 <img width="1861" alt="worker" src="https://user-images.githubusercontent.com/33431953/156719652-ecd6d226-b2bf-4700-a017-5a0e67aaf727.png">
 
