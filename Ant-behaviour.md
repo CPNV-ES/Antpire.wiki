@@ -1,4 +1,4 @@
-# Schemas
+# The main diagram
 
 You could download the diagram [here](https://github.com/CPNV-ES/Antpire/files/8183917/States.Logic.pdf) or see its [figma version](https://www.figma.com/file/K6gpyjxiMpMx3iDwwlNiLG/States-Logic?node-id=0%3A1).
 
