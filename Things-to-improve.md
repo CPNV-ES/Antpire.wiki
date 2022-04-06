@@ -24,7 +24,7 @@ Making an element only appears if it's not collided by another element is very i
 
 # Ant walking
 
-Actually when an ant walk, it doesn't have an animation. 
+Actually when an ant walks, it doesn't have an animation of walking. 
 Fortunately, an walking sprite exists into the project here : Content/ant/walking !
 
 ![AntV2b_walking](https://user-images.githubusercontent.com/70205357/162039237-fe4b3f69-7fac-4128-8608-47d30fcc4ccd.gif)
