@@ -21,3 +21,10 @@ It becomes interesting - even necessary - to add a graphical interface that will
 Currently when a world is generated, it happens that elements appear in the same place. This can produce bugs and decrease the playability of the simulation.
 
 Making an element only appears if it's not collided by another element is very important.
+
+# Ant walking
+
+Actually when an ant walk, it doesn't have an animation. 
+Fortunately, an walking sprite exists into the project here : Content/ant/walking !
+
+![AntV2b_walking](https://user-images.githubusercontent.com/70205357/162039237-fe4b3f69-7fac-4128-8608-47d30fcc4ccd.gif)
