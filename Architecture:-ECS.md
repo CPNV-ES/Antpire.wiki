@@ -15,6 +15,7 @@ Entities are only a group of components, identified by an unique integer identif
 The logic is handled by systems, which are always on the lookout for active
 components. They do not contain any data within themselves, and are only used for transforming the input data in desired manner.
 
+[Link to reading material studying different aspects of Ecs](https://trepo.tuni.fi/bitstream/handle/123456789/27593/H%C3%A4rk%C3%B6nen.pdf)
 
 ## Pseudo code comparison
 
