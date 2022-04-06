@@ -1,1 +1,0 @@
-In this section we will talk about features that may be interesting to implement / continue in order to improve the project.
