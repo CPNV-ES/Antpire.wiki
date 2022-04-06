@@ -20,4 +20,4 @@ It becomes interesting - even necessary - to add a graphical interface that will
 
 Currently when a world is generated, it happens that elements appear in the same place. This can produce bugs and decrease the playability of the simulation.
 
-Making an element ony appears if it not collided with another element is very important.
+Making an element only appears if it's not collided by another element is very important.
