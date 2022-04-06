@@ -48,4 +48,4 @@ Listens to user inputs and performs actions based on these inputs. For now, this
 
 Updates an insect movement based on its desired target position. 
 
-It takes care of colliding with collision bodies, and reacts to these collisions accordingly.
+It takes care of colliding with collision bodies, and reacts to these collisions accordingly. For now, that reaction is to turn around 180 degrees when colliding with an object.
